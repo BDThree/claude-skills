@@ -1,0 +1,26 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "will-skills",
+  "description": "Will's personal Claude Code skills and curated third-party plugins.",
+  "owner": {
+    "name": "Will"
+  },
+  "plugins": [
+    {
+      "name": "ponytail",
+      "description": "Lazy senior dev mode: the smallest code change that fully solves the task. Pinned to v5.3.3.",
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail",
+        "ref": "v5.3.3"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "will-toolkit",
+      "description": "Will's own skills.",
+      "source": "./plugins/will-toolkit",
+      "category": "productivity"
+    }
+  ]
+}
